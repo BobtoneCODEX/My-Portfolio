@@ -1,6 +1,8 @@
 import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, Menu, X, Code2, Smartphone, CloudUpload, Newspaper, Database, Layers3, ExternalLink } from "lucide-react";
 import { useState } from "react";
 
+const resumeUrl = new URL("../assets/bob.pdf", import.meta.url).href;
+
 const projects = [
   {
     number: "01",
@@ -70,7 +72,7 @@ function Portfolio() {
           {[["About", "#about"], ["Skills", "#skills"], ["Projects", "#projects"], ["Contact", "#contact"]].map(([label, href]) => (
             <a key={label} href={href} onClick={closeMenu}>{label}</a>
           ))}
-          <a className="nav-cv" href="/assets/bob.pdf" target="_blank" rel="noreferrer">View CV <ArrowUpRight size={14} /></a>
+          <a className="nav-cv" href={resumeUrl} target="_blank" rel="noreferrer">View CV <ArrowUpRight size={14} /></a>
         </nav>
       </header>
 
